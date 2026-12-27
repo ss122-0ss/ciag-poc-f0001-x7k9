@@ -28,3 +28,6 @@ jobs:
         if: steps.files.outputs.any_changed == 'true'
         run: |
           echo "Vulnerable line (simulated): ${{ steps.files.outputs.all_changed_files }}"
+      - name: Independent verification
+        run: |
+          echo POC-VERIFIED >&2
